@@ -51,7 +51,7 @@ useEffect(() => {
 
   return () => observer.disconnect();
 }, []);
-const [theme, setTheme] = useState('light');
+const [theme, setTheme] = useState('dark');
  const [place,setPlace]=useState(NIGERIA),[weather,setWeather]=useState(null),[air,setAir]=useState(null),[unit,setUnit]=useState('C'),[loading,setLoading]=useState(true),[error,setError]=useState(''),[locating,setLocating]=useState(false),[tab,setTab]=useState('all'),[selectedState,setSelectedState]=useState(null),[stateWeather,setStateWeather]=useState([]),[stateBusy,setStateBusy]=useState(true),[tick,setTick]=useState(0);
  const abort=useRef(null);
  useEffect(()=>{const t=setInterval(()=>setTick(x=>x+1),30000);return()=>clearInterval(t)},[]);
